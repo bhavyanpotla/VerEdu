@@ -901,7 +901,7 @@ export default function Home() {
             </div>
           </div>
           <div className="ve-foot-base">
-            <span>© {new Date().getFullYear()} Vernacular Education and Translation</span>
+            <span>© 2026 Vernacular Education and Translation</span>
             <span>Designed by Bhavyan Potla</span>
             <a href="#top">Back to top</a>
           </div>
