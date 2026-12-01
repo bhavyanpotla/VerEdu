@@ -280,7 +280,8 @@ export default function DashboardPage() {
   const [ready, setReady] = useState(false);
   const [on, setOn] = useState(false);
   const [demo, setDemo] = useState(false);
-  const [now] = useState(() => Date.now());
+  const [now, setNow] = useState(0);
+  useEffect(() => { setNow(Date.now()); }, []);
 
   const [range, setRange] = useState<"7d" | "30d" | "all">("30d");
   const [lang, setLang] = useState<string | null>(null);
