@@ -1107,11 +1107,12 @@ export default function DisplayPage() {
 
   const [c1] = LANG_COLORS[language] ?? ["#8ab4ff"];
   const selectedLang = DISPLAY_LANGS.find(l => l.code === language);
-  const accentRgb = {
-    hi:"138,180,255", bn:"197,138,249", mr:"103,232,249",
-    te:"74,222,128",  ta:"251,191,36",  gu:"249,168,212",
-    kn:"134,239,172"
-  }[language] ?? "138,180,255";
+  const accentMap: Record<string, string> = {
+    hi: "138,180,255", bn: "197,138,249", mr: "103,232,249",
+    te: "74,222,128", ta: "251,191,36", gu: "249,168,212",
+    kn: "134,239,172",
+  };
+  const accentRgb = accentMap[language] ?? "138,180,255";
 
   useEffect(() => { currentLanguageRef.current = language; }, [language]);
   useEffect(() => { speakEnabledRef.current = speakEnabled; }, [speakEnabled]);
